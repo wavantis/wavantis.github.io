@@ -54,7 +54,8 @@
     "eyebrow": "Get in touch",
     "title": "Have a project in mind?",
     "intro": "Let's discuss your software idea or project requirements.",
-    "note": "Contact details will be added when official channels are available."
+    "emailLabel": "Email",
+    "instagramLabel": "Instagram"
   },
   "footer": {
     "copyright": "© 2026 Wavantis",

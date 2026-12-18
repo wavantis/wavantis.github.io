@@ -54,7 +54,8 @@
     "eyebrow": "Hubungi Kami",
     "title": "Memiliki project?",
     "intro": "Diskusikan ide atau kebutuhan software Anda bersama Wavantis.",
-    "note": "Informasi kontak akan ditambahkan setelah kanal resmi tersedia."
+    "emailLabel": "Email",
+    "instagramLabel": "Instagram"
   },
   "footer": {
     "copyright": "© 2026 Wavantis",
