@@ -50,6 +50,27 @@
     "title": "Tentang Wavantis",
     "description": "Wavantis adalah software development studio independen yang berfokus pada pembuatan aplikasi mobile, web application, backend systems, dan solusi software praktis."
   },
+  "workflow": {
+    "eyebrow": "Cara Kerja Sama",
+    "title": "Layanan & Alur Kerja",
+    "intro": "Ruang lingkup dan estimasi biaya disesuaikan dengan kebutuhan bisnis Anda, tanpa paket harga yang kaku.",
+    "offersTitle": "Yang Paling Sering Dibangun",
+    "offer1Title": "Aplikasi Mobile (Android / Flutter)",
+    "offer1Desc": "Aplikasi untuk operasional lapangan, pencatatan harian, atau produk mobile bisnis.",
+    "offer2Title": "Website & Aplikasi Web",
+    "offer2Desc": "Company profile, katalog layanan, hingga sistem web internal dan dashboard.",
+    "offer3Title": "Backend API & Integrasi Sistem",
+    "offer3Desc": "Menghubungkan aplikasi dengan database, sistem yang sudah berjalan, atau perangkat keras.",
+    "stepsTitle": "Alur Kerja Sama",
+    "step1Title": "Diskusi Kebutuhan",
+    "step1Desc": "Ceritakan masalah, ide, atau proses kerja yang ingin dirapikan.",
+    "step2Title": "Ruang Lingkup & Penawaran",
+    "step2Desc": "Kami susun fitur prioritas, estimasi waktu, dan penawaran biaya yang jelas.",
+    "step3Title": "Pengerjaan Bertahap",
+    "step3Desc": "Progres dibagikan rutin agar mudah ditinjau sesuai target yang disepakati.",
+    "step4Title": "Uji Coba & Serah Terima",
+    "step4Desc": "Sistem diuji bersama hingga siap digunakan, lalu diserahkan lengkap."
+  },
   "contact": {
     "eyebrow": "Hubungi Kami",
     "title": "Memiliki project?",

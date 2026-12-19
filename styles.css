@@ -138,6 +138,16 @@ h2 { margin: 0; font-size: clamp(34px, 4.3vw, 50px); font-weight: 500; letter-sp
 .about-copy .about-education { margin-top: 27px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink); font-size: 12px; }
 .about-education span { margin-right: 17px; color: var(--accent); font: 10px var(--mono); text-transform: uppercase; }
 .about-education i { padding-inline: 5px; color: var(--accent); font-style: normal; }
+.workflow-section { padding-block: 0 92px; }
+.workflow-sublabel { margin: 0 0 14px; color: var(--accent); font: 11px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 38px; }
+.offer-card { padding: 22px 20px; border: 1px solid var(--line); background: var(--surface); }
+.offer-index, .workflow-step-num { display: block; margin-bottom: 10px; color: var(--accent); font: 11px var(--mono); }
+.offer-card h3, .workflow-step h3 { margin: 0 0 8px; font-size: 17px; font-weight: 500; line-height: 1.3; }
+.offer-card p, .workflow-step p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.workflow-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.workflow-step { padding: 22px 18px 22px 0; }
+.workflow-step + .workflow-step { padding-left: 18px; border-left: 1px solid var(--line); }
 .contact-layout { padding-block: 80px 86px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 50px; align-items: center; }
 .contact-layout-simple { grid-template-columns: minmax(0, 760px); }
 .contact-layout h2 { font-size: clamp(38px, 5vw, 58px); }
@@ -251,6 +261,11 @@ h2 { margin: 0; font-size: clamp(34px, 4.3vw, 50px); font-weight: 500; letter-sp
   .award-mark { font-size: 10px; }
   .about-layout { grid-template-columns: 1fr; gap: 23px; }
   .about-layout h2 { font-size: 48px; }
+  .workflow-section { padding-bottom: 68px; }
+  .offer-grid { grid-template-columns: 1fr; gap: 12px; }
+  .workflow-steps { grid-template-columns: 1fr; }
+  .workflow-step { padding: 18px 0; }
+  .workflow-step + .workflow-step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
   .contact-layout { padding-block: 65px; grid-template-columns: 1fr; gap: 32px; }
   .contact-layout-simple { grid-template-columns: 1fr; }
   .contact-layout h2 { font-size: 43px; }
