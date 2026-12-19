@@ -74,6 +74,12 @@
               <span data-i18n="demo.shortDescription">Deskripsi Singkat</span>
               <textarea id="admin-store-tagline" rows="2" required maxlength="160"></textarea>
             </label>
+            <label>
+              <span data-i18n="demo.whatsappNumber">Nomor WhatsApp Toko</span>
+              <input type="tel" id="admin-whatsapp" inputmode="tel" autocomplete="tel" placeholder="Contoh: 0812 3456 7890" data-i18n-attr="placeholder|demo.whatsappPlaceholder" aria-describedby="whatsapp-help">
+            </label>
+            <p class="form-hint" id="whatsapp-help" data-i18n="demo.whatsappHelp">Boleh 08..., +62..., 0062..., atau format internasional +kode negara. Disimpan hanya di browser ini.</p>
+            <p class="field-error" id="whatsapp-error" role="alert" hidden></p>
             <div class="form-actions">
               <button type="submit" class="btn btn-primary" data-i18n="demo.saveStore">Simpan Info Toko</button>
               <button type="button" id="reset-demo-btn" class="btn btn-ghost" data-i18n="demo.resetDemo">Reset Data Demo</button>
@@ -171,7 +177,8 @@
             <button type="button" class="btn-link" id="copy-wa-btn" data-i18n="demo.copyText">Salin Teks</button>
           </div>
           <pre id="wa-preview-text"></pre>
-          <p class="demo-disclaimer" data-i18n="demo.disclaimer">Pada versi toko nyata, tombol di bawah langsung membuka WhatsApp pemilik usaha (<code>wa.me/62...</code>).</p>
+          <p class="wa-destination" id="wa-destination"></p>
+          <p class="demo-disclaimer" data-i18n="demo.disclaimer">Di demo ini, tombol hanya membuka chat WhatsApp setelah nomor toko diisi. Tidak ada pesan yang dikirim otomatis.</p>
         </div>
       </div>
 

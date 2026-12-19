@@ -8,7 +8,10 @@ const TRANSLATIONS = {
     "demo.storeKicker": "KATALOG DIGITAL • ORDER WHATSAPP", "demo.backToSite": "Buat untuk bisnis Anda ↗",
     "demo.searchLabel": "Cari produk", "demo.searchPlaceholder": "Cari menu atau paket...",
     "demo.storeSettings": "Pengaturan Toko (Simulasi)", "demo.localStorageNote": "Perubahan di sini tersimpan sementara di browser Anda untuk menguji kemudahan pengelolaan toko.",
-    "demo.businessName": "Nama Usaha", "demo.shortDescription": "Deskripsi Singkat", "demo.saveStore": "Simpan Info Toko",
+    "demo.businessName": "Nama Usaha", "demo.shortDescription": "Deskripsi Singkat", "demo.whatsappNumber": "Nomor WhatsApp Toko",
+    "demo.whatsappPlaceholder": "Contoh: 0812 3456 7890", "demo.whatsappHelp": "Boleh 08..., +62..., 0062..., atau format internasional +kode negara. Disimpan hanya di browser ini.",
+    "demo.whatsappMissing": "Isi nomor WhatsApp toko dulu sebelum membuka chat.", "demo.whatsappInvalid": "Nomor tidak valid. Gunakan 08..., +62..., 0062..., atau nomor internasional dengan +kode negara.",
+    "demo.whatsappSaved": "Nomor WhatsApp toko tersimpan.", "demo.saveStore": "Simpan Info Toko",
     "demo.resetDemo": "Reset Data Demo", "demo.addProduct": "Tambah Produk Baru", "demo.addProductNote": "Coba tambahkan item baru lalu kembali ke Mode Pelanggan untuk melihat hasilnya langsung.",
     "demo.productName": "Nama Produk", "demo.category": "Kategori", "demo.categoryCake": "Kue & Roti", "demo.categoryHampers": "Hampers",
     "demo.categoryDrinks": "Minuman", "demo.price": "Harga (Rp)", "demo.shortNote": "Keterangan Singkat", "demo.addToCatalog": "+ Tambah ke Katalog",
@@ -16,13 +19,14 @@ const TRANSLATIONS = {
     "demo.customerName": "Nama Pemesan", "demo.customerPlaceholder": "Nama Anda", "demo.fulfilment": "Pengambilan",
     "demo.pickup": "Ambil di Toko", "demo.delivery": "Kirim Kurir", "demo.note": "Alamat / Catatan",
     "demo.notePlaceholder": "Mis. jam ambil 15.00 atau tulis kartu ucapan", "demo.previewLabel": "PREVIEW PESAN WHATSAPP",
-    "demo.copyText": "Salin Teks", "demo.disclaimer": "Pada versi toko nyata, tombol di bawah langsung membuka WhatsApp pemilik usaha (wa.me/62...).",
+    "demo.copyText": "Salin Teks", "demo.whatsappConfigured": "Tujuan WhatsApp: {number}", "demo.whatsappNotConfigured": "Nomor WhatsApp toko belum diatur.",
+    "demo.disclaimer": "Di demo ini, tombol hanya membuka chat WhatsApp setelah nomor toko diisi. Tidak ada pesan yang dikirim otomatis.",
     "demo.estimatedTotal": "Total Estimasi", "demo.simulateWhatsApp": "Simulasi Kirim ke WhatsApp ↗", "demo.all": "Semua",
     "demo.add": "+ Tambah", "demo.outOfStock": "Stok Habis", "demo.noResults": "Tidak ada produk yang cocok.",
     "demo.items": "item", "demo.products": "produk", "demo.stockOn": "Tandai Habis", "demo.stockOff": "Aktifkan Stok",
     "demo.saved": "Info toko diperbarui!", "demo.productAdded": "Produk ditambahkan ke katalog!", "demo.reset": "Data demo dikembalikan ke awal.",
     "demo.copied": "Teks pesanan disalin!", "demo.copyFallback": "Salin manual dari kotak preview.",
-    "demo.simulated": "Simulasi selesai: di toko nyata tombol ini membuka WhatsApp pemilik."
+    "demo.simulated": "Chat WhatsApp dibuka untuk simulasi. Pesan belum dikirim."
   },
   en: {
     "demo.badge": "LIVE DEMO", "demo.ribbonPrefix": "A ready-to-use UMKM catalog example by",
@@ -30,7 +34,10 @@ const TRANSLATIONS = {
     "demo.storeKicker": "DIGITAL CATALOG • WHATSAPP ORDER", "demo.backToSite": "Build one for your business ↗",
     "demo.searchLabel": "Search products", "demo.searchPlaceholder": "Search menu or package...",
     "demo.storeSettings": "Store Settings (Simulation)", "demo.localStorageNote": "Changes are stored temporarily in this browser to demonstrate day-to-day management.",
-    "demo.businessName": "Business Name", "demo.shortDescription": "Short Description", "demo.saveStore": "Save Store Info",
+    "demo.businessName": "Business Name", "demo.shortDescription": "Short Description", "demo.whatsappNumber": "Store WhatsApp Number",
+    "demo.whatsappPlaceholder": "Example: +62 812 3456 7890", "demo.whatsappHelp": "Use 08..., +62..., 0062..., or an international number with a country code. Stored only in this browser.",
+    "demo.whatsappMissing": "Add the store WhatsApp number before opening a chat.", "demo.whatsappInvalid": "Invalid number. Use 08..., +62..., 0062..., or an international number with a +country code.",
+    "demo.whatsappSaved": "Store WhatsApp number saved.", "demo.saveStore": "Save Store Info",
     "demo.resetDemo": "Reset Demo Data", "demo.addProduct": "Add New Product", "demo.addProductNote": "Add an item, then switch to Customer mode to see it in the catalog.",
     "demo.productName": "Product Name", "demo.category": "Category", "demo.categoryCake": "Cakes & Bread", "demo.categoryHampers": "Hampers",
     "demo.categoryDrinks": "Drinks", "demo.price": "Price (IDR)", "demo.shortNote": "Short Note", "demo.addToCatalog": "+ Add to Catalog",
@@ -38,19 +45,21 @@ const TRANSLATIONS = {
     "demo.customerName": "Customer Name", "demo.customerPlaceholder": "Your name", "demo.fulfilment": "Fulfilment",
     "demo.pickup": "Pick up", "demo.delivery": "Courier delivery", "demo.note": "Address / Note",
     "demo.notePlaceholder": "For example: pickup at 3 PM or add a greeting card", "demo.previewLabel": "WHATSAPP MESSAGE PREVIEW",
-    "demo.copyText": "Copy Text", "demo.disclaimer": "In a real store, the button below would open the owner's WhatsApp (wa.me/62...).",
+    "demo.copyText": "Copy Text", "demo.whatsappConfigured": "WhatsApp destination: {number}", "demo.whatsappNotConfigured": "The store WhatsApp number is not configured.",
+    "demo.disclaimer": "In this demo, the button only opens a WhatsApp chat after a store number is configured. It never sends a message automatically.",
     "demo.estimatedTotal": "Estimated Total", "demo.simulateWhatsApp": "Simulate WhatsApp Send ↗", "demo.all": "All",
     "demo.add": "+ Add", "demo.outOfStock": "Out of stock", "demo.noResults": "No matching products.",
     "demo.items": "items", "demo.products": "products", "demo.stockOn": "Mark out of stock", "demo.stockOff": "Enable stock",
     "demo.saved": "Store info updated!", "demo.productAdded": "Product added to catalog!", "demo.reset": "Demo data reset.",
     "demo.copied": "Order text copied!", "demo.copyFallback": "Copy the text manually from the preview.",
-    "demo.simulated": "Simulation complete: a real store would open the owner's WhatsApp."
+    "demo.simulated": "WhatsApp chat opened for simulation. The message was not sent."
   }
 };
 
 const DEFAULT_DATA = {
   storeName: "Dapur Melati",
   storeTagline: "Kue rumahan, hampers, & minuman segar. Pilih menu di bawah, pesan langsung rapi ke WhatsApp.",
+  storeWhatsapp: "",
   products: [
     { id: "p1", name: "Bolu Tape Keju Klasik", category: "Kue & Roti", price: 65000, desc: "Loyang 20x20 cm, lembut dengan parutan keju melimpah.", inStock: true },
     { id: "p2", name: "Roti Sobek Cokelat Lumer", category: "Kue & Roti", price: 38000, desc: "Isi 9 potong, dipanggang fresh setiap pagi.", inStock: true },
@@ -80,6 +89,27 @@ function saveState(state) {
   } catch (error) {
     console.warn("Demo data could not be saved in this browser.", error);
   }
+}
+
+function normalizeWhatsAppNumber(value) {
+    const raw = String(value || "").trim();
+    if (!raw) return { value: "", error: "missing" };
+    if (!/^[+0-9().\s-]+$/.test(raw)) return { value: "", error: "invalid" };
+
+    const hasInternationalPrefix = raw.startsWith("+") || raw.startsWith("00");
+    let compact = raw.replace(/[\s().-]/g, "");
+    if (compact.startsWith("00")) compact = "+" + compact.slice(2);
+    if (compact.startsWith("+")) compact = compact.slice(1);
+    if (compact.startsWith("0")) {
+      if (!compact.startsWith("08")) return { value: "", error: "invalid" };
+      compact = "62" + compact.slice(1);
+    } else if (!compact.startsWith("62") && !hasInternationalPrefix) {
+      return { value: "", error: "invalid" };
+    }
+
+    if (!/^\d{8,15}$/.test(compact)) return { value: "", error: "invalid" };
+    if (compact.startsWith("62") && !compact.startsWith("628")) return { value: "", error: "invalid" };
+    return { value: compact, error: "" };
 }
 
 let state = loadState();
@@ -155,6 +185,15 @@ function renderStoreHeader() {
   document.getElementById("store-tagline").textContent = state.storeTagline;
   document.getElementById("admin-store-name").value = state.storeName;
   document.getElementById("admin-store-tagline").value = state.storeTagline;
+  document.getElementById("admin-whatsapp").value = state.storeWhatsapp || "";
+}
+
+function setWhatsAppFeedback(message) {
+  const input = document.getElementById("admin-whatsapp");
+  const error = document.getElementById("whatsapp-error");
+  input.setAttribute("aria-invalid", message ? "true" : "false");
+  error.textContent = message || "";
+  error.hidden = !message;
 }
 
 function renderCategories() {
@@ -278,7 +317,7 @@ function renderCartBar() {
 
 function buildWaMessage() {
   const { items, total } = getCartDetails();
-  const custName = document.getElementById("cust-name").value.trim() || "(Nama Pemesan)";
+  const custName = document.getElementById("cust-name").value.trim() || (language === "en" ? "(Customer name)" : "(Nama Pemesan)");
   const deliveryValue = document.getElementById("cust-delivery").value;
   const delivery = language === "en"
     ? (deliveryValue === "Ambil di Toko" ? t("demo.pickup") : t("demo.delivery"))
@@ -290,7 +329,7 @@ function buildWaMessage() {
     "",
     ...items.map((i, idx) => `${idx + 1}. ${i.product.name} x${i.qty} = ${rupiah(i.subtotal)}`),
     "",
-    `*Total Estimasi: ${rupiah(total)}*`,
+    `*${language === "en" ? "Estimated total" : "Total Estimasi"}: ${rupiah(total)}*`,
     `${language === "en" ? "Name" : "Nama"}: ${custName}`,
     `${language === "en" ? "Fulfilment" : "Pengambilan"}: ${delivery}`
   ];
@@ -310,6 +349,12 @@ function renderModal() {
   }));
   document.getElementById("modal-total-price").textContent = rupiah(total);
   document.getElementById("wa-preview-text").textContent = buildWaMessage();
+  const destination = document.getElementById("wa-destination");
+  const normalized = normalizeWhatsAppNumber(state.storeWhatsapp);
+  destination.textContent = normalized.value
+    ? t("demo.whatsappConfigured").replace("{number}", `+${normalized.value}`)
+    : t("demo.whatsappNotConfigured");
+  destination.classList.toggle("is-missing", !normalized.value);
 }
 
 function renderAdminList() {
@@ -399,18 +444,41 @@ document.getElementById("copy-wa-btn").addEventListener("click", async () => {
 });
 
 document.getElementById("simulate-wa-btn").addEventListener("click", () => {
+  const normalized = normalizeWhatsAppNumber(state.storeWhatsapp);
+  if (!normalized.value) {
+    showToast(normalized.error === "missing" ? t("demo.whatsappMissing") : t("demo.whatsappInvalid"));
+    document.getElementById("cart-modal").hidden = false;
+    return;
+  }
+  const url = `https://wa.me/${normalized.value}?text=${encodeURIComponent(buildWaMessage())}`;
+  const chat = window.open(url, "_blank", "noopener,noreferrer");
+  if (!chat) {
+    showToast(t("demo.simulated"));
+    return;
+  }
   showToast(t("demo.simulated"));
   document.getElementById("cart-modal").hidden = true;
 });
 
 document.getElementById("store-form").addEventListener("submit", (e) => {
   e.preventDefault();
+  const phone = normalizeWhatsAppNumber(document.getElementById("admin-whatsapp").value);
+  if (phone.error === "invalid") {
+    setWhatsAppFeedback(t("demo.whatsappInvalid"));
+    showToast(t("demo.whatsappInvalid"));
+    return;
+  }
   state.storeName = document.getElementById("admin-store-name").value.trim() || DEFAULT_DATA.storeName;
   state.storeTagline = document.getElementById("admin-store-tagline").value.trim() || DEFAULT_DATA.storeTagline;
+  state.storeWhatsapp = phone.value;
   saveState(state);
   renderStoreHeader();
+  setWhatsAppFeedback("");
   showToast(t("demo.saved"));
+  if (phone.value) showToast(t("demo.whatsappSaved"));
 });
+
+document.getElementById("admin-whatsapp").addEventListener("input", () => setWhatsAppFeedback(""));
 
 document.getElementById("product-form").addEventListener("submit", (e) => {
   e.preventDefault();
