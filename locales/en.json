@@ -50,6 +50,27 @@
     "title": "About Wavantis",
     "description": "Wavantis is an independent software development studio focused on building mobile applications, web applications, backend systems, and practical software solutions."
   },
+  "workflow": {
+    "eyebrow": "How We Work",
+    "title": "Services & Workflow",
+    "intro": "Scope and pricing are tailored to your business needs, without rigid fixed packages.",
+    "offersTitle": "What We Build Most",
+    "offer1Title": "Mobile Apps (Android / Flutter)",
+    "offer1Desc": "Applications for field operations, daily tracking, or customer-facing mobile products.",
+    "offer2Title": "Websites & Web Applications",
+    "offer2Desc": "Company profiles, service catalogs, internal web tools, and reporting dashboards.",
+    "offer3Title": "Backend API & System Integration",
+    "offer3Desc": "Connecting apps with databases, existing workflows, or hardware devices.",
+    "stepsTitle": "Collaboration Flow",
+    "step1Title": "Needs Discussion",
+    "step1Desc": "Share the problem, idea, or workflow you want to improve.",
+    "step2Title": "Scope & Proposal",
+    "step2Desc": "We outline priority features, timeline, and a clear cost estimate.",
+    "step3Title": "Iterative Delivery",
+    "step3Desc": "Progress is shared regularly so you can review milestones along the way.",
+    "step4Title": "Testing & Handover",
+    "step4Desc": "Everything is tested together until ready for daily use, then handed over cleanly."
+  },
   "contact": {
     "eyebrow": "Get in touch",
     "title": "Have a project in mind?",
