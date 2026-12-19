@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="Live demo Katalog Digital & Order WhatsApp untuk UMKM oleh Wavantis.">
+  <title>Live Demo: Katalog Digital &amp; Order WhatsApp — Wavantis</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <div class="demo-ribbon">
+    <div class="shell ribbon-inner">
+      <div class="ribbon-left">
+        <span class="ribbon-badge" data-i18n="demo.badge">LIVE DEMO</span>
+        <span><span data-i18n="demo.ribbonPrefix">Contoh web katalog UMKM siap pakai oleh</span> <a href="../../">Wavantis</a></span>
+      </div>
+      <div class="ribbon-tools">
+        <div class="language-toggle" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="language-btn is-active" data-language="id" aria-pressed="true">ID</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="language-btn" data-language="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="mode-switch" role="tablist" aria-label="Mode demo">
+          <button type="button" class="mode-btn is-active" data-mode="customer" role="tab" aria-selected="true" data-i18n="demo.customerMode">Mode Pelanggan</button>
+          <button type="button" class="mode-btn" data-mode="admin" role="tab" aria-selected="false" data-i18n="demo.adminMode">Mode Pengelola</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="store-header">
+    <div class="shell store-head-inner">
+      <div>
+        <p class="store-kicker" data-i18n="demo.storeKicker">KATALOG DIGITAL • ORDER WHATSAPP</p>
+        <h1 id="store-name">Dapur Melati</h1>
+        <p class="store-note" id="store-tagline">Kue rumahan, hampers, &amp; minuman segar. Pilih menu di bawah, pesan langsung rapi ke WhatsApp.</p>
+      </div>
+      <a class="back-site" href="../../#contact" data-i18n="demo.backToSite">Buat untuk bisnis Anda &#8599;</a>
+    </div>
+  </header>
+
+  <main class="shell main-area">
+    <!-- Customer View -->
+    <section id="customer-view">
+      <div class="toolbar">
+        <div class="category-pills" id="category-pills" role="group" aria-label="Filter kategori"></div>
+        <label class="search-wrap">
+          <span class="sr-only" data-i18n="demo.searchLabel">Cari produk</span>
+          <input type="search" id="search-input" placeholder="Cari menu atau paket..." data-i18n-attr="placeholder|demo.searchPlaceholder">
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Admin Demo View -->
+    <section id="admin-view" hidden>
+      <div class="admin-grid">
+        <article class="panel">
+          <h2 data-i18n="demo.storeSettings">Pengaturan Toko (Simulasi)</h2>
+            <p class="panel-desc" data-i18n="demo.localStorageNote">Perubahan di sini tersimpan sementara di browser Anda untuk menguji kemudahan pengelolaan toko.</p>
+          <form id="store-form" class="form-stack">
+            <label>
+              <span data-i18n="demo.businessName">Nama Usaha</span>
+              <input type="text" id="admin-store-name" required maxlength="60">
+            </label>
+            <label>
+              <span data-i18n="demo.shortDescription">Deskripsi Singkat</span>
+              <textarea id="admin-store-tagline" rows="2" required maxlength="160"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="demo.saveStore">Simpan Info Toko</button>
+              <button type="button" id="reset-demo-btn" class="btn btn-ghost" data-i18n="demo.resetDemo">Reset Data Demo</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="panel">
+          <h2 data-i18n="demo.addProduct">Tambah Produk Baru</h2>
+          <p class="panel-desc" data-i18n="demo.addProductNote">Coba tambahkan item baru lalu kembali ke Mode Pelanggan untuk melihat hasilnya langsung.</p>
+          <form id="product-form" class="form-stack">
+            <label>
+              <span data-i18n="demo.productName">Nama Produk</span>
+              <input type="text" id="new-name" placeholder="Mis. Brownies Panggang Almond" required maxlength="60">
+            </label>
+            <div class="form-row">
+              <label>
+                <span data-i18n="demo.category">Kategori</span>
+                <select id="new-category">
+                  <option value="Kue & Roti" data-i18n="demo.categoryCake">Kue &amp; Roti</option>
+                  <option value="Hampers" data-i18n="demo.categoryHampers">Hampers</option>
+                  <option value="Minuman" data-i18n="demo.categoryDrinks">Minuman</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="demo.price">Harga (Rp)</span>
+                <input type="number" id="new-price" min="1000" step="500" placeholder="45000" required>
+              </label>
+            </div>
+            <label>
+              <span data-i18n="demo.shortNote">Keterangan Singkat</span>
+              <input type="text" id="new-desc" placeholder="Ukuran 20x10 cm, fresh tiap hari" maxlength="90">
+            </label>
+            <button type="submit" class="btn btn-primary" data-i18n="demo.addToCatalog">+ Tambah ke Katalog</button>
+          </form>
+        </article>
+      </div>
+
+      <article class="panel admin-list-panel">
+        <div class="panel-head">
+          <h2 data-i18n="demo.inventory">Daftar Produk &amp; Stok</h2>
+          <span class="mono-note" id="admin-count"></span>
+        </div>
+        <div class="admin-product-list" id="admin-product-list"></div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Floating Cart Bar -->
+  <div class="cart-bar" id="cart-bar" hidden>
+    <div class="shell cart-bar-inner">
+      <div>
+        <strong id="cart-summary-count">0 item</strong>
+        <span class="cart-dot">•</span>
+        <span id="cart-summary-total">Rp 0</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="open-cart-btn">Lihat Pesanan</button>
+    </div>
+  </div>
+
+  <!-- Checkout / WA Preview Modal -->
+  <div class="modal-backdrop" id="cart-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title" data-i18n="demo.orderSummary">Ringkasan Pesanan</h2>
+        <button type="button" class="close-btn" id="close-cart-btn" aria-label="Tutup" data-i18n-attr="aria-label|demo.close">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="cart-items" id="cart-items"></div>
+
+        <form id="checkout-form" class="form-stack checkout-form">
+          <div class="form-row">
+            <label>
+              <span data-i18n="demo.customerName">Nama Pemesan</span>
+              <input type="text" id="cust-name" placeholder="Nama Anda" data-i18n-attr="placeholder|demo.customerPlaceholder" required>
+            </label>
+            <label>
+              <span data-i18n="demo.fulfilment">Pengambilan</span>
+              <select id="cust-delivery">
+                <option value="Ambil di Toko" data-i18n="demo.pickup">Ambil di Toko</option>
+                <option value="Kirim Kurir" data-i18n="demo.delivery">Kirim Kurir</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            <span data-i18n="demo.note">Alamat / Catatan</span>
+            <input type="text" id="cust-note" placeholder="Mis. jam ambil 15.00 atau tulis kartu ucapan" data-i18n-attr="placeholder|demo.notePlaceholder">
+          </label>
+        </form>
+
+        <div class="wa-preview-box">
+          <div class="wa-preview-head">
+            <span data-i18n="demo.previewLabel">PREVIEW PESAN WHATSAPP</span>
+            <button type="button" class="btn-link" id="copy-wa-btn" data-i18n="demo.copyText">Salin Teks</button>
+          </div>
+          <pre id="wa-preview-text"></pre>
+          <p class="demo-disclaimer" data-i18n="demo.disclaimer">Pada versi toko nyata, tombol di bawah langsung membuka WhatsApp pemilik usaha (<code>wa.me/62...</code>).</p>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-total">
+          <span data-i18n="demo.estimatedTotal">Total Estimasi</span>
+          <strong id="modal-total-price">Rp 0</strong>
+        </div>
+        <button type="button" class="btn btn-primary" id="simulate-wa-btn" data-i18n="demo.simulateWhatsApp">Simulasi Kirim ke WhatsApp &#8599;</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

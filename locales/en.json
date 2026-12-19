@@ -29,7 +29,8 @@
     "empty": "No featured projects are available yet.",
     "error": "Selected projects could not be loaded right now.",
     "details": "View project details",
-    "professional": "Professional work"
+    "professional": "Professional work",
+    "demoLink": "Try the digital catalog & WhatsApp order demo ↗"
   },
   "capabilities": {
     "eyebrow": "Capabilities",
