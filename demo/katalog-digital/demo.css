@@ -356,6 +356,20 @@ h1 {
   background: #fff;
   color: var(--ink);
 }
+.form-hint {
+  margin: -6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+.field-error {
+  margin: -6px 0 0;
+  color: #a33c32;
+  font-size: 12px;
+}
+.form-stack input[aria-invalid="true"] {
+  border-color: #b44b3e;
+  outline: 2px solid #f2d2cd;
+}
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -493,6 +507,14 @@ h1 {
   margin: 8px 0 0;
   font-size: 11px;
   color: var(--muted);
+}
+.wa-destination {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--accent);
+}
+.wa-destination.is-missing {
+  color: #a33c32;
 }
 .modal-foot {
   padding: 14px 20px;
